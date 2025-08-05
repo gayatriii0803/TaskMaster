@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809549101367",
+    "project_id": "taskmaster-376d5",
+    "storage_bucket": "taskmaster-376d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809549101367:android:e90ca83e13c07b086a82b2",
+        "android_client_info": {
+          "package_name": "com.taskmaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQP41IvTv2uZt-myLEUNU5I_YR_OAbeAY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
